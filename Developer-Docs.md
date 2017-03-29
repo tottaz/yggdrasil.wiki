@@ -24,6 +24,6 @@
 
 <h2 id="getting-started" style="font-size: 18px; margin-top: 0.83em; margin-bottom: 0.83em; color: rgb(59, 59, 59); border-bottom-width: 1px; border-bottom-style: solid; border-bottom-color: rgb(228, 234, 240); font-family: Helvetica, Arial, sans-serif;">Getting Started</h2>
 
-<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">You will need a copy of Yggdrasil to develop with. Grab a copy of Yggdrasil from [here](https://github.com/tottaz/yggdrasil), to be added to the Yggdrasil repository put a ticket in to Global Support to requet to be added, make sure that your project has budget and is approved and add that in the ticket.<br />
+<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">You will need a copy of Yggdrasil to develop with. Grab a copy of Yggdrasil from [here](https://github.com/tottaz/yggdrasil)
 <br />
-&nbsp;</p>
+</p>
