@@ -5,7 +5,7 @@ Use git to clone your copy of yggdrasil on to your server or development environ
 ## # To Run
 After install point your browser to the url where yggdrasil is installed.
 
-A installation scripts is showing up, fill in all the details.
+An installation scripts is showing up, fill in all the details.
 
 If for some reason the installation went wrong, and you need to rerun - delete the file database.php - it's located in the folder app->config
 
