@@ -1,0 +1,3 @@
+The software architecture principle used is extremely DRY (Do not Repeat Yourself) and there are no code generators and endless configuration files.
+
+The modular extension extends the CodeIgniter framework. Modules are groups of independent mini applications, typically following the MVC methodology (model, view, controller), arranged in an application modules sub-directory that can be dropped into other CodeIgniter applications. 
