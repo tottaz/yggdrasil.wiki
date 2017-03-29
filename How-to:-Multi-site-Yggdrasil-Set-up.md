@@ -3,59 +3,59 @@ Setting the base URL
 
 The first step of getting GreenGarden working anywhere automatically is curing it of it's most pointless configuration setting. Enter this code into the app/config/config.php file and it will automatically support pretty much any kind of URL.
 
-/*
+    /*
+    |--------------------------------------------------------------------------
+    | Base Site URL
+    |--------------------------------------------------------------------------
+    |
+    | URL to your Yggdrasil. Typically this will be your base URL,
+    | WITH a trailing slash:
+    |
+    | http://www.your-site.com/
+    |
+    */
 
-|--------------------------------------------------------------------------
-| Base Site URL
-|--------------------------------------------------------------------------
-|
-| URL to your Yggdrasil. Typically this will be your base URL,
-| WITH a trailing slash:
-|
-| http://www.your-site.com/
-|
-*/
+    if(isset($_SERVER['HTTP_HOST']))
+    {
+       $config['base_url'] = isset($_SERVER['HTTPS']) && strtolower($_SERVER['HTTPS']) == 'on' ? 'https' : 'http';
+       $config['base_url'] .= '://'. $_SERVER['HTTP_HOST'];
+       $config['base_url'] .= str_replace(basename($_SERVER['SCRIPT_NAME']), '', $_SERVER['SCRIPT_NAME']);
+    }
 
-if(isset($_SERVER['HTTP_HOST']))
-{
-    $config['base_url'] = isset($_SERVER['HTTPS']) && strtolower($_SERVER['HTTPS']) == 'on' ? 'https' : 'http';
-    $config['base_url'] .= '://'. $_SERVER['HTTP_HOST'];
-    $config['base_url'] .= str_replace(basename($_SERVER['SCRIPT_NAME']), '', $_SERVER['SCRIPT_NAME']);
-}
+    else
+    {
+        $config['base_url'] = 'http://localhost/';;
+    }
 
-else
-{
-    $config['base_url'] = 'http://localhost/';;
-}
-
-Setting a SITE constant
+## Setting a SITE constant
 
 So the website URL is now set and links are fully working around the site. Next we need a way to work out throughout our code which site is currently being used. Amongst other things, this will help us with selecting the right database settings later.
 
-/*
-|--------------------------------------------------------------------------
-| Site
-| Set a constant for whichever site you happen to be running, if its not here
-| it will fatal error.
-|--------------------------------------------------------------------------
-*/
-switch($_SERVER['HTTP_HOST'])
-{
-    case 'example.com':
-    case 'www.example.com':
-        define('SITE', 'example');
-    break;
+    /*
+    |--------------------------------------------------------------------------
+    | Site
+    | Set a constant for whichever site you happen to be running, if its not here
+    | it will fatal error.
+    |--------------------------------------------------------------------------
+    */
+    switch($_SERVER['HTTP_HOST'])
+    {
+          case 'example.com':
+          case 'www.example.com':
+            define('SITE', 'example');
+          break;
     
-    case 'example2.com':
-    case 'www.example2.com':
-        define('SITE', 'example2');
-    break;
-    
-    default:
-        define('SITE', 'default');
-    break;
-}
-Domain based database settings
+          case 'example2.com':
+          case 'www.example2.com':
+            define('SITE', 'example2');
+          break;
+
+         default:
+            define('SITE', 'default');
+         break; 
+      }
+
+## Domain based database settings
 
 Now that Yggdrasil has its links working and it knows what site it is trying to run, it needs to know the database configuration for this domain. To do that, we can break down our config into domain specific "Database groups".
 
