@@ -59,88 +59,87 @@ So the website URL is now set and links are fully working around the site. Next 
 
 Now that Yggdrasil has its links working and it knows what site it is trying to run, it needs to know the database configuration for this domain. To do that, we can break down our config into domain specific "Database groups".
 
-<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
-/*
-| -------------------------------------------------------------------
-| DATABASE CONNECTIVITY SETTINGS
-| -------------------------------------------------------------------
-| This file will contain the settings needed to access your database.
-|
-| For complete instructions please consult the "Database Connection"
-| page of the User Guide.
-|
-| -------------------------------------------------------------------
-| EXPLANATION OF VARIABLES
-| -------------------------------------------------------------------
-|
-| ['hostname'] The hostname of your database server.
-| ['username'] The username used to connect to the database
-| ['password'] The password used to connect to the database
-| ['database'] The name of the database you want to connect to
-| ['dbdriver'] The database type. ie: mysql.  Currently supported:
-     mysql, mysqli, postgre, odbc, mssql
-| ['dbprefix'] You can add an optional prefix, which will be added
-|     to the table name when using the  Active Record class
-| ['pconnect'] TRUE/FALSE - Whether to use a persistent connection
-| ['db_debug'] TRUE/FALSE - Whether database errors should be displayed.
-| ['active_r'] TRUE/FALSE - Whether to load the active record class
-| ['cache_on'] TRUE/FALSE - Enables/disables query caching
-| ['cachedir'] The path to the folder where cache files should be stored
-|
-| The $active_group variable lets you choose which connection group to
-| make active.  By default there is only one group (the "default" group).
-|
-*/
+    <?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+    /*
+    | -------------------------------------------------------------------
+    | DATABASE CONNECTIVITY SETTINGS
+    | -------------------------------------------------------------------
+    | This file will contain the settings needed to access your database.
+    |
+    | For complete instructions please consult the "Database Connection"
+    | page of the User Guide.
+    |
+    | -------------------------------------------------------------------
+    | EXPLANATION OF VARIABLES
+    | -------------------------------------------------------------------
+    |
+    | ['hostname'] The hostname of your database server.
+    | ['username'] The username used to connect to the database
+    | ['password'] The password used to connect to the database
+    | ['database'] The name of the database you want to connect to
+    | ['dbdriver'] The database type. ie: mysql.  Currently supported:
+      mysql, mysqli, postgre, odbc, mssql
+    | ['dbprefix'] You can add an optional prefix, which will be added
+    |     to the table name when using the  Active Record class
+    | ['pconnect'] TRUE/FALSE - Whether to use a persistent connection
+    | ['db_debug'] TRUE/FALSE - Whether database errors should be displayed.
+    | ['active_r'] TRUE/FALSE - Whether to load the active record class
+    | ['cache_on'] TRUE/FALSE - Enables/disables query caching
+    | ['cachedir'] The path to the folder where cache files should be stored
+    |
+    | The $active_group variable lets you choose which connection group to
+    | make active.  By default there is only one group (the "default" group).
+    |
+    */
 
-$active_record = TRUE;
+    $active_record = TRUE;
 
-$db['default']['hostname'] = "localhost";
-$db['default']['username'] = "";
-$db['default']['password'] = "";
-$db['default']['database'] = "";
-$db['default']['dbdriver'] = "mysql";
-$db['default']['dbprefix'] = "";
-$db['default']['pconnect'] = TRUE;
-$db['default']['db_debug'] = TRUE;
-$db['default']['cache_on'] = FALSE;
-$db['default']['cachedir'] = "";
-$db['default']['char_set'] = "utf8";
-$db['default']['dbcollat'] = "utf8_general_ci";
+    $db['default']['hostname'] = "localhost";
+    $db['default']['username'] = "";
+    $db['default']['password'] = "";
+    $db['default']['database'] = "";
+    $db['default']['dbdriver'] = "mysql";
+    $db['default']['dbprefix'] = "";
+    $db['default']['pconnect'] = TRUE;
+    $db['default']['db_debug'] = TRUE;
+    $db['default']['cache_on'] = FALSE;
+    $db['default']['cachedir'] = "";
+    $db['default']['char_set'] = "utf8";
+    $db['default']['dbcollat'] = "utf8_general_ci";
 
-// example
-$db['example']['hostname'] = "localhost";
-$db['example']['username'] = "root";
-$db['example']['password'] = "";
-$db['example']['database'] = "example";
-$db['example']['dbdriver'] = "mysql";
-$db['example']['dbprefix'] = "";
-$db['example']['active_r'] = TRUE;
-$db['example']['pconnect'] = TRUE;
-$db['example']['db_debug'] = TRUE;
-$db['example']['cache_on'] = FALSE;
-$db['example']['cachedir'] = "";
-$db['example']['char_set'] = "utf8";
-$db['example']['dbcollat'] = "utf8_general_ci";
+    // example
+    $db['example']['hostname'] = "localhost";
+    $db['example']['username'] = "root";
+    $db['example']['password'] = "";
+    $db['example']['database'] = "example";
+    $db['example']['dbdriver'] = "mysql";
+    $db['example']['dbprefix'] = "";
+    $db['example']['active_r'] = TRUE;
+    $db['example']['pconnect'] = TRUE;
+    $db['example']['db_debug'] = TRUE;
+    $db['example']['cache_on'] = FALSE;
+    $db['example']['cachedir'] = "";
+    $db['example']['char_set'] = "utf8";
+    $db['example']['dbcollat'] = "utf8_general_ci";
 
-// Example 2
-$db['example2']['hostname'] = "localhost";
-$db['example2']['username'] = "root";
-$db['example2']['password'] = "root";
-$db['example2']['database'] = "testfoo";
-$db['example2']['dbdriver'] = "mysql";
-$db['example2']['dbprefix'] = "";
-$db['example2']['active_r'] = TRUE;
-$db['example2']['pconnect'] = TRUE;
-$db['example2']['db_debug'] = TRUE;
-$db['example2']['cache_on'] = FALSE;
-$db['example2']['cachedir'] = "";
-$db['example2']['char_set'] = "utf8";
-$db['example2']['dbcollat'] = "utf8_general_ci";
+    // Example 2
+    $db['example2']['hostname'] = "localhost";
+    $db['example2']['username'] = "root";
+    $db['example2']['password'] = "root";
+    $db['example2']['database'] = "testfoo";
+    $db['example2']['dbdriver'] = "mysql";
+    $db['example2']['dbprefix'] = "";
+    $db['example2']['active_r'] = TRUE;
+    $db['example2']['pconnect'] = TRUE;
+    $db['example2']['db_debug'] = TRUE;
+    $db['example2']['cache_on'] = FALSE;
+    $db['example2']['cachedir'] = "";
+    $db['example2']['char_set'] = "utf8";
+    $db['example2']['dbcollat'] = "utf8_general_ci";
 
-// Check the configuration group in use exists, if not use the default
-$active_group = (defined('SITE') && array_key_exists(SITE, $db)) ? SITE : 'default';
-
-?>
+    // Check the configuration group in use exists, if not use the default
+    $active_group = (defined('SITE') && array_key_exists(SITE, $db)) ? SITE : 'default';
+   ?>
 
 The little snippet of code at the bottom will check to see if the SITE constant you have set matches up with a database group. If it doesn't, it will use the default configuration group.
 
