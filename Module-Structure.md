@@ -1,4 +1,4 @@
-<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">GreenGarden is built to be modular, so creating modules is a pretty simple process. The core modules are stored in&nbsp;<dfn style="background-color: rgb(232, 232, 232); text-shadow: none; padding: 2px 4px;">system/greengarden/modules</dfn>&nbsp;and any module that are created should go into &nbsp;<dfn style="background-color: rgb(232, 232, 232); text-shadow: none; padding: 2px 4px;">system/greengarden/modules</dfn>.</p>
+<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">Yggdrasil is built to be modular, so creating modules is a pretty simple process. The core modules are stored in&nbsp;<dfn style="background-color: rgb(232, 232, 232); text-shadow: none; padding: 2px 4px;">app->modules</dfn>&nbsp;and any module that are created should go into &nbsp;<dfn style="background-color: rgb(232, 232, 232); text-shadow: none; padding: 2px 4px;">app->modules</dfn>.</p>
 
 <p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">Each module can contain the following directories:</p>
 
@@ -19,7 +19,7 @@
 <pre style="font-family: monospace, serif; font-size: 16px; white-space: pre-wrap; word-wrap: break-word; color: rgb(34, 34, 34); line-height: 22px;">
 
 
-<code class="javascript" style="font-family: monospace, serif; font-size: 11px; text-shadow: none; display: block; padding: 1em; background-color: rgb(71, 73, 73); color: rgb(209, 217, 225); border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background-position: initial initial; background-repeat: initial initial;"><span class="xml">system/greengarden/modules/media/controllers/media.php
+<code class="javascript" style="font-family: monospace, serif; font-size: 11px; text-shadow: none; display: block; padding: 1em; background-color: rgb(71, 73, 73); color: rgb(209, 217, 225); border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background-position: initial initial; background-repeat: initial initial;"><span class="xml">app->modules->dashboard->controllers->dashboard.php
 </span></code>
 </pre>
 
@@ -31,7 +31,7 @@
 
 <div class="tip" style="font-size: 13px; color: rgb(59, 59, 59); font-style: italic; margin-bottom: 15px; font-family: Helvetica, Arial, sans-serif;"><strong>Note:</strong>&nbsp;this is only necessary when using&nbsp;<code style="font-family: monospace, serif; font-size: 11px; text-shadow: none;">$this-&gt;db-&gt;query()</code>&nbsp;or similar. Active Record such as<code style="font-family: monospace, serif; font-size: 11px; text-shadow: none;">$this-&gt;db-&gt;where()</code>&nbsp;and&nbsp;<code style="font-family: monospace, serif; font-size: 11px; text-shadow: none;">$this-&gt;db-&gt;get()</code>&nbsp;add the prefix automatically. You can also manage your tables with dbforge to avoid this step as it automatically adds the prefix.</div>
 
-<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">If you wish to create a module that is available for use across all sites on a Multi-Site install then you can specify your own prefix before running queries to that table. Just remember to set it back in case GreenGarden makes more queries after your module. You may set the prefix using&nbsp;<code style="font-family: monospace, serif; font-size: 11px; text-shadow: none;">$this-&gt;db-&gt;set_dbprefix(&#39;custom&#39;);</code>&nbsp;and you may set it back by using&nbsp;<code style="font-family: monospace, serif; font-size: 11px; text-shadow: none;">$this-&gt;db-&gt;set_dbprefix(SITE_REF.&#39;_&#39;);</code></p>
+<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">If you wish to create a module that is available for use across all sites on a Multi-Site install then you can specify your own prefix before running queries to that table. Just remember to set it back in case Yggdrasil makes more queries after your module. You may set the prefix using&nbsp;<code style="font-family: monospace, serif; font-size: 11px; text-shadow: none;">$this-&gt;db-&gt;set_dbprefix(&#39;custom&#39;);</code>&nbsp;and you may set it back by using&nbsp;<code style="font-family: monospace, serif; font-size: 11px; text-shadow: none;">$this-&gt;db-&gt;set_dbprefix(SITE_REF.&#39;_&#39;);</code></p>
 
 <p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">Here is the basic structure for the details.php file:</p>
 
@@ -51,7 +51,7 @@
                 <span class="string" style="color:rgb(138, 190, 183)">&#39;en&#39;</span> =&gt; <span class="string" style="color:rgb(138, 190, 183)">&#39;Sample&#39;</span>
             ),
             <span class="string" style="color:rgb(138, 190, 183)">&#39;description&#39;</span> =&gt; <span class="keyword" style="color:rgb(204, 153, 204)">array</span>(
-                <span class="string" style="color:rgb(138, 190, 183)">&#39;en&#39;</span> =&gt; <span class="string" style="color:rgb(138, 190, 183)">&#39;This is a GreenGarden module sample.&#39;</span>
+                <span class="string" style="color:rgb(138, 190, 183)">&#39;en&#39;</span> =&gt; <span class="string" style="color:rgb(138, 190, 183)">&#39;This is a Yggdrasil module sample.&#39;</span>
             ),
             <span class="string" style="color:rgb(138, 190, 183)">&#39;frontend&#39;</span> =&gt; <span class="keyword" style="color:rgb(204, 153, 204)">true</span>,
             <span class="string" style="color:rgb(138, 190, 183)">&#39;backend&#39;</span> =&gt; <span class="keyword" style="color:rgb(204, 153, 204)">true</span>,
@@ -81,7 +81,7 @@
 
 <h2 id="public-controllers" style="font-size: 18px; margin-top: 0.83em; margin-bottom: 0.83em; color: rgb(59, 59, 59); border-bottom-width: 1px; border-bottom-style: solid; border-bottom-color: rgb(228, 234, 240); font-family: Helvetica, Arial, sans-serif;">Public Controllers</h2>
 
-<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">In a normal CodeIgniter installation there is only one controller class. In GreenGarden there are four. Controller, My_Controller, Admin_Controller and Public_Controller. To use one of these you can extend them like so:</p>
+<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">In a normal CodeIgniter installation there is only one controller class. In Yggdrasil there are four. Controller, My_Controller, Admin_Controller and Public_Controller. To use one of these you can extend them like so:</p>
 
 <pre style="font-family: monospace, serif; font-size: 16px; white-space: pre-wrap; word-wrap: break-word; color: rgb(34, 34, 34); line-height: 22px;">
 
@@ -107,7 +107,7 @@
 
 <p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">Admin controllers have a few different properties to them. It will automatically check that a user has permission to be there, and redirect them to a login page if not. This means they either need to have a user role of &quot;admin&quot; or be allowed specific permission to access the module.</p>
 
-<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;"><dfn style="background-color: rgb(232, 232, 232); text-shadow: none; padding: 2px 4px;">system/greengarden/modules/<strong>&lt;module-name&gt;</strong>/controllers/admin.php</dfn></p>
+<p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;"><dfn style="background-color: rgb(232, 232, 232); text-shadow: none; padding: 2px 4px;">app->modules-><strong>&lt;module-name&gt;</strong>/controllers/admin.php</dfn></p>
 
 <pre style="font-family: monospace, serif; font-size: 16px; white-space: pre-wrap; word-wrap: break-word; color: rgb(34, 34, 34); line-height: 22px;">
 
