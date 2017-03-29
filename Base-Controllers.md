@@ -16,8 +16,8 @@ My_Controller is what the controllers below extend, so if you are using Public_C
 * Collects data about the current user into $this->current_user
 * Handles permissions based on the module and user
 * Sets the output profiler based on the preference
-* Public_Controller
 
+## Public_Controller
 Used for front-end controllers, the Public_Controller class will run the following processes before your controller:
 
 * Calls the public_controller event
@@ -26,8 +26,8 @@ Used for front-end controllers, the Public_Controller class will run the followi
 * Sets up the APPPATH_URI and BASE_URI javascript variables
 * Loads variables from the variable module
 * Loads theme options
-* Admin_Controller
 
+## Admin_Controller
 Used for all admin controllers. Will do the following:
 
 * Checks to see if the user has control panel access
