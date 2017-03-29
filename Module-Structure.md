@@ -19,7 +19,7 @@
 <pre style="font-family: monospace, serif; font-size: 16px; white-space: pre-wrap; word-wrap: break-word; color: rgb(34, 34, 34); line-height: 22px;">
 
 
-<code class="javascript" style="font-family: monospace, serif; font-size: 11px; text-shadow: none; display: block; padding: 1em; background-color: rgb(71, 73, 73); color: rgb(209, 217, 225); border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background-position: initial initial; background-repeat: initial initial;"><span class="xml">app->modules->dashboard->controllers->dashboard.php
+<code class="javascript" style="font-family: monospace, serif; font-size: 11px; text-shadow: none; display: block; padding: 1em; background-color: rgb(71, 73, 73); color: rgb(209, 217, 225); border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background-position: initial initial; background-repeat: initial initial;"><span class="xml">app->modules->dashboard->controllers->Dashboard.php
 </span></code>
 </pre>
 
