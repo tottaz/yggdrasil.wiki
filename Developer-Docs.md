@@ -1,5 +1,3 @@
-<h1 id="developer-docs" style="font-size: 25px; margin-top: 0.67em; margin-bottom: 0.67em; color: rgb(34, 34, 34); font-family: Helvetica, Arial, sans-serif;">Developer Docs</h1>
-
 <p style="margin: 1em 0px; font-size: 13px; color: rgb(59, 59, 59); font-family: Helvetica, Arial, sans-serif;">Welcome to the Yggdrasil Developer manual. If you are a PHP developer interested in developing for Yggdrasil, then you have come to right place!</p>
 
 <h2 id="why-develop-for-pyrocms" style="font-size: 18px; margin-top: 0.83em; margin-bottom: 0.83em; color: rgb(59, 59, 59); border-bottom-width: 1px; border-bottom-style: solid; border-bottom-color: rgb(228, 234, 240); font-family: Helvetica, Arial, sans-serif;">Why Develop for YggDrasil?</h2>
