@@ -50,6 +50,7 @@ The model manages the behavior and data of the application domain, responds to r
 ## View
 
 The view manages the display of information.
+
         <script type='text/javascript' src='https://www.google.com/jsapi'></script>;
         <script type='text/javascript'>
         google.load('visualization', '1', {'packages': ['geochart']});
