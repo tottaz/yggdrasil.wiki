@@ -50,12 +50,12 @@ The model manages the behavior and data of the application domain, responds to r
 ## View
 
 The view manages the display of information.
-    <script type='text/javascript' src='https://www.google.com/jsapi'></script>;
-      <script type='text/javascript'>
-       google.load('visualization', '1', {'packages': ['geochart']});
-       google.setOnLoadCallback(drawRegionsMap);
+        <script type='text/javascript' src='https://www.google.com/jsapi'></script>;
+        <script type='text/javascript'>
+        google.load('visualization', '1', {'packages': ['geochart']});
+        google.setOnLoadCallback(drawRegionsMap);
 
-       function drawRegionsMap() { 
+        function drawRegionsMap() { 
           var data = google.visualization.arrayToDataTable([
           ['Country', 'Media Hits'],
           <?php foreach ($graph as $graphs) { ?>
