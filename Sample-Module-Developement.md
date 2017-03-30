@@ -45,7 +45,7 @@ The model manages the behavior and data of the application domain, responds to r
                         ->group_by('geo_country.country')
                         ->get('news_items')
                         ->result_array();
-}
+     }
  
 ## View
 
