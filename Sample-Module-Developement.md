@@ -32,7 +32,7 @@ The model manages the behavior and data of the application domain, responds to r
     /**
      * @var string The name of the clients table
      */
-        protected $table = 'news_items';
+        protected $table = 'country';
 
       // Get all the countries from the media table
       public function get_map_country() {
@@ -45,6 +45,8 @@ The model manages the behavior and data of the application domain, responds to r
                         ->group_by('geo_country.country')
                         ->get('news_items')
                         ->result_array();
+
+            }
      }
  
 ## View
