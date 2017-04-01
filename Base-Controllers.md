@@ -3,7 +3,7 @@ Yggdrasil comes with several base controllers to extend that allow you to tap in
     class Media extends Admin_Controller
     {
         public function __construct()
-    {
+    }
 
 ## My_Controller
 
