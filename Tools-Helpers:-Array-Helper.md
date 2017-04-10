@@ -15,7 +15,7 @@ Reformat an array to be ready for the HTML Select helper or other shenanigans.
 
 This function can behave in different ways based on how you pass in your arguments. Please refer to one of the following formats:
 
-array_for_select($array, $keys_key, $values_key)
+    array_for_select($array, $keys_key, $values_key)
 
 This is the most common usage and will reformat your array so that the $keys_key will be the new array keys and the $values_key will be the new values. See code example below.
 
